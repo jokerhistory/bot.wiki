@@ -1,1 +1,1 @@
-Welcome to the bot wiki! 你好吗
+Welcome to the bot wiki! 你好吗 世界
